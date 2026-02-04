@@ -9,7 +9,7 @@ The circuit does not need a MOSFET because the op‑amp supplies a constant low�
 | Issue |	Recommendation |
 | - |	- |
 | IRL540 discontinued	| Do not try to source it; it’s no longer manufactured. |
-| PCBWay’s suggested substitute – IRFZ44NPBF	| DO NOT USE. In a low‑voltage gate‑drive configuration the IRFZ44N will not turn on properly, resulting in little or no current flow. |
+| IRFZ44NPBF has been suggested as a substitute	| DO NOT USE. In a low‑voltage gate‑drive configuration the IRFZ44N will not turn on properly, resulting in little or no current flow. |
 
 ## Recommended Replacement Options
 
